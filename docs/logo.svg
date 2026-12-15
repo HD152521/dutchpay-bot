@@ -1,15 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="N빵 정산기 로고">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4c9aff"/><stop offset="1" stop-color="#1b64da"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4c9aff"/><stop offset="1" stop-color="#1857c9"/></linearGradient>
+    <linearGradient id="head" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3edff"/></linearGradient>
   </defs>
   <rect width="256" height="256" rx="60" fill="url(#bg)"/>
-  <!-- 세 조각으로 나뉜 빵(원) -->
-  <g transform="translate(128 132)">
-    <path d="M0 0 L0 -84 A84 84 0 0 1 72.7 42 Z" fill="#ffe0a3" transform="translate(4 -3)"/>
-    <path d="M0 0 L72.7 42 A84 84 0 0 1 -72.7 42 Z" fill="#ffc95c" transform="translate(0 6)"/>
-    <path d="M0 0 L-72.7 42 A84 84 0 0 1 0 -84 Z" fill="#ffffff" transform="translate(-4 -3)"/>
-    <circle r="12" fill="#1b64da"/>
-  </g>
-  <!-- 정산 화살표 -->
-  <path d="M188 46h30m-10-10 10 10-10 10" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 안테나 끝 동전 -->
+  <line x1="128" y1="70" x2="128" y2="44" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="128" cy="38" r="15" fill="#ffc83d" stroke="#e0a11a" stroke-width="4"/>
+  <!-- 귀 -->
+  <rect x="34" y="116" width="22" height="46" rx="11" fill="#d6e4ff"/>
+  <rect x="200" y="116" width="22" height="46" rx="11" fill="#d6e4ff"/>
+  <!-- 머리 -->
+  <rect x="52" y="70" width="152" height="136" rx="40" fill="url(#head)"/>
+  <!-- 화면 -->
+  <rect x="72" y="94" width="112" height="78" rx="24" fill="#0f2a5c"/>
+  <!-- 나누기 표시 눈 -->
+  <circle cx="128" cy="113" r="8" fill="#5ef0c4"/>
+  <rect x="96" y="127" width="64" height="10" rx="5" fill="#5ef0c4"/>
+  <circle cx="128" cy="152" r="8" fill="#5ef0c4"/>
+  <!-- 볼 -->
+  <circle cx="80" cy="188" r="7" fill="#ffb4b4" opacity=".8"/>
+  <circle cx="176" cy="188" r="7" fill="#ffb4b4" opacity=".8"/>
 </svg>
